@@ -7,6 +7,7 @@ https://mangomint1805.github.io/toeic/ (web chính sắp chạm giới hạn 1 G
 - Nội dung câu hỏi (sách có bản quyền) **không** nằm trong repo này: để ở Firestore, học viên phải đăng nhập Google mới xem được.
 - Audio nén giống web chính: MP3 mono 48 kbps · 24 kHz (`ffmpeg -i in.mp3 -c:a libmp3lame -b:a 48k -ar 24000 -ac 1 out.mp3`).
 
-Bộ đề dự kiến:
-- 63–72: 영단기 토익 실전 1000제 1 (bộ xanh cam), 10 đề
-- Economy TOEIC 1000 Vol 1–5
+Đang có:
+- `t21`–`t26`: Listening (Part 1–4) của TOEIC 1000 Listening/Reading Test 1–6 (bộ xanh cam, 영단기 토익 실전 1000제). Phần Reading và Test 7–10 vẫn ở web chính.
+
+Dự kiến thêm: Economy TOEIC 1000 Vol 1–5, Hackers.
