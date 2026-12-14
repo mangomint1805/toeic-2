@@ -9,5 +9,6 @@ https://mangomint1805.github.io/toeic/ (web chính sắp chạm giới hạn 1 G
 
 Đang có:
 - `t21`–`t26`: Listening (Part 1–4) của TOEIC 1000 Listening/Reading Test 1–6 (bộ xanh cam, 영단기 토익 실전 1000제). Phần Reading và Test 7–10 vẫn ở web chính.
+- `t261`–`t263`: Hackers TOEIC Listening (Diagnostic Test 50 câu, Actual Test 1–2 mỗi đề 100 câu, format cũ: P1 10 · P2 30 · P3 30 · P4 30). Chỉ có Listening.
 
-Dự kiến thêm: Economy TOEIC 1000 Vol 1–5, Hackers.
+Dự kiến thêm: Economy TOEIC 1000 Vol 1–5.
