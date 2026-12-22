@@ -11,4 +11,4 @@ https://mangomint1805.github.io/toeic/ (web chính sắp chạm giới hạn 1 G
 - `t21`–`t26`: Listening (Part 1–4) của TOEIC 1000 Listening/Reading Test 1–6 (bộ xanh cam, 영단기 토익 실전 1000제). Phần Reading và Test 7–10 vẫn ở web chính.
 - `t261`–`t263`: Hackers TOEIC Listening (Diagnostic Test 50 câu, Actual Test 1–2 mỗi đề 100 câu, format cũ: P1 10 · P2 30 · P3 30 · P4 30). Chỉ có Listening.
 
-Dự kiến thêm: Economy TOEIC 1000 Vol 1–5.
+- `t301`–`t395`: đề format cũ từ Economy TOEIC 1/2/4/5, Big Step TOEIC 3, Tomato Compact (`t301`–`310` Eco 1, `311`–`320` Eco 2, `331`–`340` Eco 4, `341`–`350` Eco 5, `351`–`354` Big Step 3, `361`–`375` Tomato Listening; Tomato Reading `381`–`395` không có media). File ở đây **mã hoá** (`*.x` = IV 12 byte + AES-256-GCM); khoá nằm trong dữ liệu đề ở Firestore (`data.mk`), trang làm bài giải mã bằng `assets/mx.js` của web chính. Audio 40 kbps · 22,05 kHz mono.
