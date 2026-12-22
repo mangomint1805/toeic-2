@@ -12,3 +12,4 @@ https://mangomint1805.github.io/toeic/ (web chính sắp chạm giới hạn 1 G
 - `t261`–`t263`: Hackers TOEIC Listening (Diagnostic Test 50 câu, Actual Test 1–2 mỗi đề 100 câu, format cũ: P1 10 · P2 30 · P3 30 · P4 30). Chỉ có Listening.
 
 - `t301`–`t395`: đề format cũ từ Economy TOEIC 1/2/4/5, Big Step TOEIC 3, Tomato Compact (`t301`–`310` Eco 1, `311`–`320` Eco 2, `331`–`340` Eco 4, `341`–`350` Eco 5, `351`–`354` Big Step 3, `361`–`375` Tomato Listening; Tomato Reading `381`–`395` không có media). File ở đây **mã hoá** (`*.x` = IV 12 byte + AES-256-GCM); khoá nằm trong dữ liệu đề ở Firestore (`data.mk`), trang làm bài giải mã bằng `assets/mx.js` của web chính. Audio 40 kbps · 22,05 kHz mono.
+- `t401`–`t410`: ETS 2023 Test 1–10 (format mới, đủ 7 part), mã hoá giống trên.
